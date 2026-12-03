@@ -1225,7 +1225,7 @@ Minutes 45-55: Whole-class synthesis. Instructor asks: "What evaluation pattern 
 
 Second in-class peer code review session, focused entirely on reproducibility audit. This round uses a different partner pairing from Week 11 (rotate the assignment ring by two positions so no student reviews the same partner twice).
 
-Pre-class setup: Instructor circulates the reproducibility audit checklist 48 hours before class. Each student must have their repository in a state where it could plausibly be reviewed by a stranger.
+Pre-class setup: Instructor circulates the [reproducibility audit checklist](exercises/week12/reproducibility_audit_checklist.md) 48 hours before class. Each student must have their repository in a state where it could plausibly be reviewed by a stranger.
 
 Reproducibility Audit Checklist (reviewer works through these in order):
   1. Clone test: Does `git clone <repo> && cd <repo> && pip install -r requirements.txt && make reproduce` complete without errors on a fresh environment? (If not: what is the first failure point?)
@@ -1243,7 +1243,9 @@ After class: reviewer submits the completed checklist as a GitHub PR review or a
 
 *Facilitation notes:* Distribute the audit checklist as a printout at the start of class — even students who read it digitally benefit from a physical copy to mark up. During minutes 0-30, circulate and ask each reviewer "Which checklist item have you found to be the hardest to verify so far?" If a student's `make reproduce` fails immediately, help them get unstuck (one intervention of up to 3 minutes) rather than letting them spend the whole period debugging a trivial environment issue. Remind reviewers that a PARTIAL is not a pass: if a reproduction command exists but is not documented in the README, that is PARTIAL, not PASS.
 
-*Materials needed:* Reproducibility audit checklist (printed or shared digitally 48 hours before class); GitHub access for all students; laptops required; sha256sum available on each machine
+📄 **Audit checklist:** [Reproducibility Audit Checklist](exercises/week12/reproducibility_audit_checklist.md)
+
+*Materials needed:* [Reproducibility audit checklist](exercises/week12/reproducibility_audit_checklist.md) (printed or shared digitally 48 hours before class); GitHub access for all students; laptops required; sha256sum available on each machine
 
 ---
 
@@ -1259,7 +1261,7 @@ After class: reviewer submits the completed checklist as a GitHub PR review or a
 3. Write responses to two skeptical reviewer questions about your AI methodology in rebuttal-letter style (reviewer_response_<lastname>.md). Quote each hypothetical reviewer comment, then write a 100-150 word response citing your evaluation protocol, baseline comparison, and reproducibility controls.
 4. Write the limitations section for your final paper in RevTeX (400-600 words, not counting inline citations). Identify at least two project-specific failure modes, quantify at least one where possible, describe what would be required to overcome each limitation, and cite at least one paper from this week's reading group that contextualizes your argument. Save as limitations_<lastname>.tex.
 5. Resolve all blocking comments from your Week 11 peer review in REVIEW_RESPONSES.md. For each blocking comment, either implement the fix and reference the commit SHA or justify in one paragraph why an alternative approach is preferable.
-6. Run the reproducibility audit checklist against your own repository as a self-audit. Record PASS, PARTIAL, or FAIL for each item, include the evidence for each rating, and submit the result as self_audit_checklist_<lastname>.md. For any PARTIAL or FAIL item, add a brief remediation plan.
+6. Run the [reproducibility audit checklist](exercises/week12/reproducibility_audit_checklist.md) against your own repository as a self-audit. Record PASS, PARTIAL, or FAIL for each item, include the evidence for each rating, and submit the result as self_audit_checklist_<lastname>.md. For any PARTIAL or FAIL item, add a brief remediation plan.
 
 **Deliverables:**
 - results_draft_<lastname>.tex — draft results section in RevTeX
@@ -1287,6 +1289,7 @@ After class: reviewer submits the completed checklist as a GitHub PR review or a
 - Semantic Scholar or Google Scholar for paper discovery
 - APS Physical Review Data author guidelines (https://journals.aps.org/prd/authors)
 - GitHub Pull Request interface for resolving and referencing review comments
+- [Reproducibility Audit Checklist](exercises/week12/reproducibility_audit_checklist.md) — the five audit items with commands, PASS/PARTIAL/FAIL criteria, and summary template
 - GNU Make for running the reproduction command during self-audit
 - sha256sum for generating and verifying file checksums in the audit
 
